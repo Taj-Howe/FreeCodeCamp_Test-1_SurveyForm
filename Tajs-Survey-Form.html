@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css"/>
+  </head>
+<body>
+    <div class="container">
+      <header class="header">
+        <h1 id="title" class="text-center">Taj's Consulting Firm Client Form</h1>
+ <p id="description">This form will determine if my services are a good fit for your business. Please fill out the information to the best of your ability.</p>
+ <form id="survey-form">
+  <div class="form">
+  <div class="sub-header">
+      <h2 id="contact-info">Contact Information</h2> 
+  </div>
+     <div class="form-input">
+             <label id="name-label" for="name">Name</label>
+                 <input 
+                 id="name"
+                 type="text"
+                 placeholder="Full Name"
+                 required
+                 />
+        </div>
+     <div class="form-input">
+             <label id="email-label" for="email">Email</label> 
+                 <input 
+                 id="email"
+                 type="email"
+                 name="email"
+                 placeholder="Email Address"
+                 required
+                 />
+     </div>
+     <div class="form-input">
+             <label id="number-label" for="number">Phone Number</label> 
+                 <input 
+                 id="number"
+                 type="number"
+                 min="10"
+                 max="11"
+                 name="phone-number"
+                 placeholder="Phone Number"
+             />
+     </div>
+ </div>
+ <div class="sub-header">
+    <h2 id="services">Select your service</h2>
+ </div>
+     <div class="form-input">
+        <select id="dropdown">
+            <option disabled selected value>Select your package...</option>
+            <option value="web-dev">Web Development</option>
+            <option value="web-dev-marketing">Web Development + Marketing Strategy</option>
+            <option value="web-dev-marketing-media">Web Development + Marketing Strategy + Media Production</option>
+        </select>
+     </div>
+ <div class="sub-header">
+    <h2>Your Industry</h2>
+ </div>
+ <div >
+      <input
+            name="Industry"
+            value="Architect"
+            type="radio"
+            class="input-radio"
+            checked
+        /> 
+    <label>Architect</label>
+ </div>
+ <div>
+    <input
+        name="Industry"
+        value="Coach-consultant"
+        type="radio"
+        class="input-radio"
+        checked
+    /> 
+    <label>Coach/Consultant</label>
+ </div>
+ <div>
+        <input
+            name="Industry"
+            value="Lawyer"
+            type="radio"
+            class="input-radio"
+            checked
+        /> 
+    <label>Lawyer</label>
+ </div>
+ <div class="sub-header">
+    <h2>Your goals:</h2>
+ </div>
+    <div>
+        <input 
+            name="goal-1"
+            value="make-more-money"
+            type="checkbox"
+            class="input-checkbox"
+        /> 
+        <label>Make more money</label>
+    </div>
+    <div>
+        <input 
+            name="goal-2"
+            value="grow-your-audience"
+            type="checkbox"
+            class="input-checkbox"
+        /> 
+        <label>Grow your audience</label>
+    </div>
+    <div>
+        <input 
+            name="goal-3"
+            value="save-time"
+            type="checkbox"
+            class="input-checkbox"
+        /> 
+        <label>Save time</label>
+
+    </div>
+ <div class="sub-header">
+    <h2>Your business</h2>
+ </div>
+    <div class="form-input">
+        <p>Please describe your businesses core product or service:</p>
+        <textarea
+            id="bis-description"
+            class="bis-description-input"
+            name="bis-description"
+            placerholder="Short description..."
+            >
+        </textarea>
+    </div>
+ <div class="form-input">
+    <button type="submit" id="submit" class="submit-button">
+        Submit
+      </button>
+ </div>
+ 
+</div>
+</form>
+ </body> 
